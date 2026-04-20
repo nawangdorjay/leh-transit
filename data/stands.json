@@ -1,0 +1,64 @@
+{
+  "stands": [
+    {
+      "id": "new-bus-stand",
+      "name": "Leh New Bus Stand",
+      "location": "Near main market, Leh",
+      "coordinates": {"lat": 34.1526, "lon": 77.5771},
+      "type": "bus_and_taxi",
+      "services": ["JKSRTC buses", "HPTDC buses", "Some shared taxis"],
+      "routes_from_here": ["Kargil", "Srinagar", "Manali", "Nubra", "Hemis"],
+      "timing": "5:00 AM - 8:00 AM (main departures)",
+      "facilities": ["Waiting area", "Ticket counter", "Small shops"],
+      "tips": "Main departure point. Arrive by 5 AM for best options."
+    },
+    {
+      "id": "taxi-stand-fort",
+      "name": "Taxi Stand near Leh Fort",
+      "location": "Fort Road, below Leh Palace",
+      "coordinates": {"lat": 34.1657, "lon": 77.5808},
+      "type": "shared_taxi",
+      "services": ["Shared taxis to Nubra", "Shared taxis to Pangong", "Shared taxis to Tso Moriri", "Shared taxis to Hanle"],
+      "routes_from_here": ["Nubra Valley", "Pangong Lake", "Tso Moriri", "Hanle"],
+      "timing": "5:30 AM - 8:00 AM (main departures)",
+      "facilities": ["Tea stalls", "Basic waiting"],
+      "tips": "Best place for Nubra and Pangong shared taxis. Taxis leave when full (6-7 passengers)."
+    },
+    {
+      "id": "taxi-stand-market",
+      "name": "Main Market Taxi Point",
+      "location": "Main Bazaar Road, Leh",
+      "coordinates": {"lat": 34.1550, "lon": 77.5760},
+      "type": "shared_taxi",
+      "services": ["Shared taxis to local monasteries", "Day hire taxis", "Some inter-district taxis"],
+      "routes_from_here": ["Hemis", "Thiksey", "Shey", "Alchi", "Lamayuru"],
+      "timing": "7:00 AM onwards",
+      "facilities": ["Shops", "Restaurants", "Travel agents"],
+      "tips": "Good for day-trip taxis and monastery circuits. Negotiate price before boarding."
+    },
+    {
+      "id": "changspa-travel",
+      "name": "Changspa Road Travel Agents",
+      "location": "Changspa Road, Leh",
+      "coordinates": {"lat": 34.1580, "lon": 77.5720},
+      "type": "travel_agent",
+      "services": ["Manali taxis", "Srinagar taxis", "Zanskar trips", "Tour packages", "Bike rentals"],
+      "routes_from_here": ["Manali", "Srinagar", "Zanskar"],
+      "timing": "9:00 AM - 8:00 PM",
+      "facilities": ["Multiple travel agencies", "Cafes", "Gear shops"],
+      "tips": "Backpacker hub. Compare prices across 3-4 agencies before booking. Most long-distance taxis book from here."
+    },
+    {
+      "id": "airport",
+      "name": "Kushok Bakula Rimpochee Airport",
+      "location": "Leh Airport Road",
+      "coordinates": {"lat": 34.1359, "lon": 77.5464},
+      "type": "airport",
+      "services": ["Flights to Delhi", "Flights to Srinagar", "Flights to Jammu", "Seasonal to Chandigarh"],
+      "routes_from_here": ["Delhi", "Srinagar", "Jammu"],
+      "timing": "Flights typically 6 AM - 12 PM (before afternoon winds)",
+      "facilities": ["Basic terminal", "Taxi stand outside"],
+      "tips": "All morning flights due to afternoon turbulence. Book 2-3 months ahead for summer. Altitude affects planes — flights sometimes cancel."
+    }
+  ]
+}

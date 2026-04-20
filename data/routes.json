@@ -1,0 +1,300 @@
+{
+  "routes": [
+    {
+      "id": "leh-nubra",
+      "origin": "Leh",
+      "destination": "Nubra Valley",
+      "via": "Khardung La",
+      "types": ["shared_taxi", "bus"],
+      "shared_taxi": {
+        "departures": ["5:30 AM", "6:00 AM", "6:30 AM", "7:00 AM", "7:30 AM", "8:00 AM"],
+        "cost_min": 700,
+        "cost_max": 800,
+        "duration": "5-6 hours",
+        "stand": "New Bus Stand / Taxi Stand near Leh Fort",
+        "seats": 6,
+        "notes": "Taxis leave when full. Book a day early in peak season (Jul-Aug)."
+      },
+      "bus": {
+        "operator": "HPTDC / JKSRTC",
+        "departures": ["7:00 AM", "7:30 AM"],
+        "cost": 350,
+        "duration": "6-7 hours",
+        "stand": "Leh Bus Stand",
+        "frequency": "Daily (summer only)",
+        "notes": "Limited seats. Arrive 30 min early."
+      },
+      "destinations_served": ["Diskit", "Hunder", "Sumur", "Panamik"],
+      "pass": "Khardung La (5,359m)",
+      "season": "May - October",
+      "tips": [
+        "First taxi fills fastest — arrive by 5:30 AM",
+        "Carry water and snacks — no stops for 3 hours after Khardung La",
+        "Acclimatize in Leh for 24 hours before this trip",
+        "Return taxis from Nubra leave by 2-3 PM"
+      ]
+    },
+    {
+      "id": "leh-pangong",
+      "origin": "Leh",
+      "destination": "Pangong Lake",
+      "via": "Chang La",
+      "types": ["shared_taxi"],
+      "shared_taxi": {
+        "departures": ["6:00 AM", "6:30 AM", "7:00 AM"],
+        "cost_min": 700,
+        "cost_max": 900,
+        "duration": "5-6 hours",
+        "stand": "Taxi Stand near Leh Fort / Main Market",
+        "seats": 6,
+        "notes": "Most go to Spangmik. Some continue to Merak."
+      },
+      "bus": null,
+      "destinations_served": ["Spangmik", "Merak", "Lukung"],
+      "pass": "Chang La (5,360m)",
+      "season": "May - October",
+      "tips": [
+        "Most people do day trip or 1-night stay",
+        "Return taxis from Pangong leave by 12-1 PM",
+        "Army tea stall at Chang La — good stop",
+        "No ATMs after Tangtse — carry cash"
+      ]
+    },
+    {
+      "id": "leh-tsomoriri",
+      "origin": "Leh",
+      "destination": "Tso Moriri",
+      "via": "Chang La / Upshi route",
+      "types": ["shared_taxi"],
+      "shared_taxi": {
+        "departures": ["5:00 AM", "6:00 AM"],
+        "cost_min": 800,
+        "cost_max": 1000,
+        "duration": "7-8 hours",
+        "stand": "Taxi Stand near Leh Fort",
+        "seats": 6,
+        "notes": "Fewer taxis than Nubra/Pangong. Confirm departure a day before."
+      },
+      "bus": null,
+      "destinations_served": ["Korzok"],
+      "pass": null,
+      "season": "June - September",
+      "tips": [
+        "Very remote — limited facilities at Tso Moriri",
+        "Carry extra food and water",
+        "Homestays available in Korzok village",
+        "Altitude ~4,500m — higher AMS risk"
+      ]
+    },
+    {
+      "id": "leh-kargil",
+      "origin": "Leh",
+      "destination": "Kargil",
+      "via": "Fotu La / Lamayuru",
+      "types": ["shared_taxi", "bus"],
+      "shared_taxi": {
+        "departures": ["6:00 AM", "7:00 AM", "8:00 AM", "9:00 AM"],
+        "cost_min": 500,
+        "cost_max": 700,
+        "duration": "4-5 hours",
+        "stand": "New Bus Stand / Taxi Stand",
+        "seats": 6,
+        "notes": "More frequent than other routes. Also used for Srinagar transit."
+      },
+      "bus": {
+        "operator": "JKSRTC",
+        "departures": ["7:00 AM", "8:00 AM"],
+        "cost": 350,
+        "duration": "5-6 hours",
+        "stand": "Leh Bus Stand",
+        "frequency": "Daily",
+        "notes": "Cheaper but slower."
+      },
+      "destinations_served": ["Kargil", "Lamayuru (en route)", "Mulbekh (en route)"],
+      "pass": "Fotu La (4,108m)",
+      "season": "May - November",
+      "tips": [
+        "Good route for AMS — gradual altitude gain",
+        "Stop at Lamayuru Monastery if time permits",
+        "Kargil has better connectivity to Srinagar"
+      ]
+    },
+    {
+      "id": "leh-srinagar",
+      "origin": "Leh",
+      "destination": "Srinagar",
+      "via": "Kargil, Zoji La",
+      "types": ["shared_taxi", "bus"],
+      "shared_taxi": {
+        "departures": ["5:00 AM", "5:30 AM"],
+        "cost_min": 1500,
+        "cost_max": 2000,
+        "duration": "2 days (overnight in Kargil)",
+        "stand": "New Bus Stand",
+        "seats": 6,
+        "notes": "Overnight stop in Kargil. Cost includes Kargil-Srinagar next day."
+      },
+      "bus": {
+        "operator": "JKSRTC",
+        "departures": ["5:30 AM"],
+        "cost": 1200,
+        "duration": "2 days",
+        "stand": "Leh Bus Stand",
+        "frequency": "Daily (summer)",
+        "notes": "Very long journey. Limited comfort."
+      },
+      "destinations_served": ["Srinagar", "Kargil (transit)", "Sonamarg (en route)"],
+      "pass": "Zoji La (3,528m)",
+      "season": "May - November",
+      "tips": [
+        "Book Kargil hotel in advance during peak season",
+        "Srinagar route has gradual altitude gain — better for AMS",
+        "Beautiful scenery through Sonamarg"
+      ]
+    },
+    {
+      "id": "leh-manali",
+      "origin": "Leh",
+      "destination": "Manali",
+      "via": "Multiple passes (Tanglang La, Baralacha La, Rohtang)",
+      "types": ["shared_taxi"],
+      "shared_taxi": {
+        "departures": ["4:00 AM", "5:00 AM"],
+        "cost_min": 2500,
+        "cost_max": 3500,
+        "duration": "2 days (overnight at Sarchu or Jispa)",
+        "stand": "New Bus Stand / travel agents on Changspa Road",
+        "seats": 6,
+        "notes": "One of the most scenic roads in the world. Very rough in sections."
+      },
+      "bus": {
+        "operator": "HPTDC / HRTC",
+        "departures": ["5:00 AM"],
+        "cost": 1800,
+        "duration": "2 days",
+        "stand": "Leh Bus Stand",
+        "frequency": "Daily (June-Sept)",
+        "notes": "Book well in advance."
+      },
+      "destinations_served": ["Manali", "Sarchu (transit)", "Jispa (transit)"],
+      "pass": "Tanglang La (5,328m), Lachalung La, Baralacha La, Rohtang (3,978m)",
+      "season": "June - mid-October",
+      "tips": [
+        "Carry extra fuel — few pumps between Leh and Manali",
+        "Overnight at Sarchu (tent camps) or Jispa (hotels)",
+        "Dramatic altitude changes — high AMS risk",
+        "Start very early to cross passes before afternoon weather"
+      ]
+    },
+    {
+      "id": "leh-hemis",
+      "origin": "Leh",
+      "destination": "Hemis Monastery",
+      "via": null,
+      "types": ["shared_taxi", "local_bus"],
+      "shared_taxi": {
+        "departures": ["Flexible — hire from taxi stand"],
+        "cost_min": 100,
+        "cost_max": 150,
+        "duration": "45 minutes",
+        "stand": "Main Market / Fort Road",
+        "seats": 6,
+        "notes": "Can also do Hemis-Thiksey-Shey as a day circuit (₹500-800 for full day taxi)."
+      },
+      "bus": {
+        "operator": "Local",
+        "departures": ["8:00 AM", "10:00 AM", "2:00 PM"],
+        "cost": 30,
+        "duration": "1 hour",
+        "stand": "Leh Bus Stand",
+        "frequency": "Few daily",
+        "notes": "Inconsistent timing — shared taxi more reliable."
+      },
+      "destinations_served": ["Hemis", "Thiksey (nearby)", "Shey Palace (nearby)"],
+      "pass": null,
+      "season": "Year-round",
+      "tips": [
+        "Combine Hemis + Thiksey + Shey in one day",
+        "Hemis Festival in June/July — very crowded",
+        "Shared day taxi is best value for monastery circuit"
+      ]
+    },
+    {
+      "id": "leh-alchi",
+      "origin": "Leh",
+      "destination": "Alchi / Lamayuru",
+      "via": null,
+      "types": ["shared_taxi"],
+      "shared_taxi": {
+        "departures": ["7:00 AM", "8:00 AM", "9:00 AM"],
+        "cost_min": 200,
+        "cost_max": 400,
+        "duration": "2-3 hours (Alchi), 4-5 hours (Lamayuru)",
+        "stand": "New Bus Stand / Taxi Stand",
+        "seats": 6,
+        "notes": "Most taxis go to Kargil and drop you at Alchi/Lamayuru on the way."
+      },
+      "bus": null,
+      "destinations_served": ["Alchi", "Likir", "Lamayuru", "Basgo"],
+      "pass": null,
+      "season": "Year-round (Alchi), May-October (Lamayuru)",
+      "tips": [
+        "Alchi has the oldest monastic paintings in Ladakh",
+        "Lamayuru — 'Moonland' landscape is stunning",
+        "Can do as a long day trip or overnight at Lamayuru"
+      ]
+    },
+    {
+      "id": "leh-hanle",
+      "origin": "Leh",
+      "destination": "Hanle",
+      "via": "Nyoma",
+      "types": ["shared_taxi"],
+      "shared_taxi": {
+        "departures": ["5:00 AM", "6:00 AM"],
+        "cost_min": 900,
+        "cost_max": 1200,
+        "duration": "7-8 hours",
+        "stand": "Taxi Stand near Leh Fort",
+        "seats": 6,
+        "notes": "Very few taxis. Often need to charter. Check a day before."
+      },
+      "bus": null,
+      "destinations_served": ["Hanle", "Nyoma (transit)"],
+      "pass": null,
+      "season": "June - September",
+      "tips": [
+        "Home to Indian Astronomical Observatory — book stargazing in advance",
+        "Very remote — carry supplies",
+        "ILP required",
+        "Limited accommodation — book ahead"
+      ]
+    },
+    {
+      "id": "leh-zanskar",
+      "origin": "Leh",
+      "destination": "Zanskar (Padum)",
+      "via": null,
+      "types": ["shared_taxi"],
+      "shared_taxi": {
+        "departures": ["5:00 AM (when road is open)"],
+        "cost_min": 1500,
+        "cost_max": 2500,
+        "duration": "2 days (road) / Chadar Trek 4-5 days (winter)",
+        "stand": "Travel agents on Changspa Road",
+        "seats": 6,
+        "notes": "Road access only summer. Winter = Chadar Trek (frozen river). Very limited shared taxis — often need to charter."
+      },
+      "bus": null,
+      "destinations_served": ["Padum"],
+      "pass": "Pensi La (4,400m)",
+      "season": "July - September (road), January-February (Chadar)",
+      "tips": [
+        "One of the most remote areas in India",
+        "Chadar Trek requires experienced guides and permits",
+        "Road can close without notice — build buffer days",
+        "Very limited facilities at Padum"
+      ]
+    }
+  ]
+}
